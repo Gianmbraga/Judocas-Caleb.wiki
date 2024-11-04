@@ -1,4 +1,1 @@
-modelo de domínio
-modelo de domínio
-modelo de domínio
-modelo de domínio
+![Diagrama_de_Dominio](https://github.com/user-attachments/assets/a9d83f7d-55c3-49dc-a6ab-7a0d0bb4fdd2)
