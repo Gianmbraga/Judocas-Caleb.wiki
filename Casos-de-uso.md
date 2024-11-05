@@ -1,6 +1,8 @@
 ![Diagram1 0](https://github.com/user-attachments/assets/c0e01d96-71c0-49ac-b136-75695d994dbf)
 
 ***
+
+### UC001 - Atualizar Aluno
 | Identificador   | UC001                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -11,7 +13,7 @@
 | Ponto de Inclusão | UC002 - Buscar Aluno    |
 | Ponto de Extensão | Não há                  |
 
-### UC001 - Atualizar Aluno
+
 **Fluxo Principal**
 1. A secretaria busca pelo aluno a ser atualizado.
 2. O sistema exibe o formulário de atualização de dados do aluno.
