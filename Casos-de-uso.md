@@ -23,6 +23,7 @@
 * 2a1. O sistema informa que o aluno buscado não existe no sistema.
 * 2a2. Retorna ao passo 1 do fluxo principal.
 
+***
 
 | Identificador   | UC002                    |
 |-----------------|--------------------------|
@@ -43,6 +44,9 @@
 * 2a. Aluno inexistente
 * 2a1. O sistema informa que o aluno buscado não existe no sistema.
 * 2a2. Retorna ao passo 1 do fluxo principal.
+
+***
+
 
 | Identificador   | UC003                    |
 |-----------------|--------------------------|
@@ -66,6 +70,9 @@
 * 2a1. O sistema informa que o professor buscado não existe no sistema.
 * 2a2. Retorna ao passo 1 do fluxo principal.
 
+***
+
+
 | Identificador   | UC004                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -85,6 +92,9 @@
 * 2a. Professor inexistente
 * 2a1. O sistema informa que o professor buscado não existe no sistema.
 * 2a2. Retorna ao passo 1 do fluxo principal.
+
+***
+
 
 | Identificador   | UC005                    |
 |-----------------|--------------------------|
@@ -108,6 +118,9 @@
 * 2a1. O sistema informa que o filiado buscado não existe no sistema.
 * 2a2. Retorna ao passo 1 do fluxo principal.
 
+***
+
+
 | Identificador   | UC006                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -129,6 +142,9 @@
 * 4a. Carteira de filiado
 * 4a1. O sistema solicita a emissão de carteira de filiado para o novo professor.
 
+***
+
+
 | Identificador   | UC007                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -145,6 +161,9 @@
 2. O sistema exibe o formulário de emissão de carteira.
 3. A secretaria preenche o formulário com as informações do filiado.
 4. O sistema armazena as informações da nova carteira emitida.
+
+***
+
 
 | Identificador   | UC008                    |
 |-----------------|--------------------------|
@@ -166,6 +185,9 @@
 **Fluxo de Extensão**
 * 4a. Carteira de filiado
 * 4a1. O sistema solicita a emissão de carteira de filiado para o novo aluno.
+
+***
+
 
 | Identificador   | UC009                    |
 |-----------------|--------------------------|
@@ -189,6 +211,9 @@
 * 2a1. O sistema informa que a entidade buscada não existe no sistema.
 * 2a2. Retorna ao passo 1 do fluxo principal.
 
+***
+
+
 | Identificador   | UC010                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -208,6 +233,9 @@
 * 2a. Entidade inexistente
 * 2a1. O sistema informa que a entidade buscada não existe no sistema.
 * 2a2. Retorna ao passo 1 do fluxo principal.
+
+***
+
 
 | Identificador   | UC011                    |
 |-----------------|--------------------------|
