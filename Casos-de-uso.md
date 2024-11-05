@@ -27,6 +27,7 @@
 
 ***
 
+### UC002 - Buscar Aluno
 | Identificador   | UC002                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -37,7 +38,7 @@
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
 
-### UC002 - Buscar Aluno
+
 **Fluxo Principal**
 1. A secretaria insere o critério de busca do aluno.
 2. O sistema exibe os dados do aluno encontrado.
@@ -49,7 +50,7 @@
 
 ***
 
-
+### UC003 - Atualizar Professor
 | Identificador   | UC003                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -60,7 +61,7 @@
 | Ponto de Inclusão | UC004 - Buscar Professor |
 | Ponto de Extensão | Não há                  |
 
-### UC003 - Atualizar Professor
+
 **Fluxo Principal**
 1. A secretaria busca pelo professor a ser atualizado.
 2. O sistema exibe o formulário de atualização de dados do professor.
@@ -74,7 +75,7 @@
 
 ***
 
-
+### UC004 - Buscar Professor
 | Identificador   | UC004                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -85,7 +86,7 @@
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
 
-### UC004 - Buscar Professor
+
 **Fluxo Principal**
 1. A secretaria insere o critério de busca do professor.
 2. O sistema exibe os dados do professor encontrado.
@@ -97,7 +98,7 @@
 
 ***
 
-
+### UC005 - Renovar Carteira de Filiado
 | Identificador   | UC005                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -108,7 +109,7 @@
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
 
-### UC005 - Renovar Carteira de Filiado
+
 **Fluxo Principal**
 1. A secretaria seleciona a opção de renovação de carteira.
 2. O sistema exibe o formulário de renovação.
@@ -122,7 +123,7 @@
 
 ***
 
-
+### UC006 - Adicionar Professor
 | Identificador   | UC006                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -133,7 +134,7 @@
 | Ponto de Inclusão | UC007 - Emitir Carteira de Filiado |
 | Ponto de Extensão | Não há                  |
 
-### UC006 - Adicionar Professor
+
 **Fluxo Principal**
 1. A secretaria seleciona a opção de adicionar professor.
 2. O sistema exibe o formulário de cadastro do professor.
@@ -146,7 +147,7 @@
 
 ***
 
-
+### UC007 - Emitir Carteira de Filiado
 | Identificador   | UC007                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -157,7 +158,7 @@
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
 
-### UC007 - Emitir Carteira de Filiado
+
 **Fluxo Principal**
 1. A secretaria seleciona a opção de emitir carteira de filiado.
 2. O sistema exibe o formulário de emissão de carteira.
@@ -166,7 +167,7 @@
 
 ***
 
-
+### UC008 - Adicionar Aluno
 | Identificador   | UC008                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -177,7 +178,7 @@
 | Ponto de Inclusão | UC007 - Emitir Carteira de Filiado |
 | Ponto de Extensão | Não há                  |
 
-### UC008 - Adicionar Aluno
+
 **Fluxo Principal**
 1. A secretaria seleciona a opção de adicionar aluno.
 2. O sistema exibe o formulário de cadastro do aluno.
@@ -190,7 +191,7 @@
 
 ***
 
-
+### UC009 - Atualizar Entidades Acadêmicas
 | Identificador   | UC009                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -201,7 +202,7 @@
 | Ponto de Inclusão | UC010 - Buscar Entidades/Academias |
 | Ponto de Extensão | Não há                  |
 
-### UC009 - Atualizar Entidades Acadêmicas
+
 **Fluxo Principal**
 1. A secretaria busca a entidade acadêmica a ser atualizada.
 2. O sistema exibe o formulário de atualização de dados da entidade.
@@ -215,7 +216,7 @@
 
 ***
 
-
+### UC010 - Buscar Entidades/Academias
 | Identificador   | UC010                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -226,7 +227,7 @@
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
 
-### UC010 - Buscar Entidades/Academias
+
 **Fluxo Principal**
 1. A secretaria insere o critério de busca da entidade.
 2. O sistema exibe os dados da entidade encontrada.
@@ -238,7 +239,7 @@
 
 ***
 
-
+### UC011 - Adicionar Entidades Acadêmicas
 | Identificador   | UC011                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -249,7 +250,7 @@
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
 
-### UC011 - Adicionar Entidades Acadêmicas
+
 **Fluxo Principal**
 1. A secretaria seleciona a opção de adicionar entidade acadêmica.
 2. O sistema exibe o formulário de cadastro da entidade.
