@@ -7,5 +7,9 @@
 ***
 
 ### Diagramas e especificações
-* 📊 [Casos de Uso](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Casos-de-uso)
-* 📈 [Modelo de Domínio](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Modelo-de-dom%C3%ADnio)
+* 📊 [Casos de Uso](link)
+    * Sublista 1
+        * Sublista da Sublista 1
+        * Sublista da Sublista 2
+    * Sublista 2
+* 📈 [Modelo de Domínio](link)
