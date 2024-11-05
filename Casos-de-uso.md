@@ -19,7 +19,7 @@
 4. O sistema armazena as informações atualizadas do aluno.
 
 **Fluxo Alternativo**
-2a. Aluno inexistente
+2a. Aluno inexistente </br>
 2a1. O sistema informa que o aluno buscado não existe no sistema.
 2a2. Retorna ao passo 1 do fluxo principal.
 
