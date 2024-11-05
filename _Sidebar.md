@@ -7,7 +7,7 @@
 ***
 
 ### Diagramas e especificações
-* 📊 [Casos de Uso](link)
+* 📊 [Casos de Uso](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Casos-de-uso)
     * [UC001 - Atualizar Aluno](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Casos-de-uso#uc001---atualizar-aluno)
     * [UC002 - Buscar Aluno](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Casos-de-uso#uc002---buscar-aluno)
     * [UC003 - Atualizar Professor](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Casos-de-uso#uc003---atualizar-professor)
@@ -20,4 +20,4 @@
     * [UC010 - Buscar Entidade / Academia](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Casos-de-uso#uc010---buscar-entidadesacademias)
     * [UC011 - Adicionar Entidade Academica](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Casos-de-uso#uc011---adicionar-entidades-acad%C3%AAmicas)
 
-* 📈 [Modelo de Domínio](link)
+* 📈 [Modelo de Domínio](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Modelo-de-dom%C3%ADnio)
