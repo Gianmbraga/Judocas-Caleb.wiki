@@ -6,7 +6,7 @@
 
 ***
 
-### Diagramas e especificações
+### Diagramas e modelos
 * 📊 [Casos de Uso](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Casos-de-uso)
     * [UC001 - Atualizar Aluno](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Casos-de-uso#uc001---atualizar-aluno)
     * [UC002 - Buscar Aluno](https://github.com/Gianmbraga/Judocas-Caleb/wiki/Casos-de-uso#uc002---buscar-aluno)
