@@ -19,9 +19,9 @@
 4. O sistema armazena as informações atualizadas do aluno.
 
 **Fluxo Alternativo**
-2a. Aluno inexistente <br>
-2a1. O sistema informa que o aluno buscado não existe no sistema.
-2a2. Retorna ao passo 1 do fluxo principal.
+* 2a. Aluno inexistente <br>
+* 2a1. O sistema informa que o aluno buscado não existe no sistema.
+* 2a2. Retorna ao passo 1 do fluxo principal.
 
 
 | Identificador   | UC002                    |
@@ -40,9 +40,9 @@
 2. O sistema exibe os dados do aluno encontrado.
 
 **Fluxo Alternativo**
-2a. Aluno inexistente
-2a1. O sistema informa que o aluno buscado não existe no sistema.
-2a2. Retorna ao passo 1 do fluxo principal.
+* 2a. Aluno inexistente
+* 2a1. O sistema informa que o aluno buscado não existe no sistema.
+* 2a2. Retorna ao passo 1 do fluxo principal.
 
 | Identificador   | UC003                    |
 |-----------------|--------------------------|
@@ -62,9 +62,9 @@
 4. O sistema armazena as informações atualizadas do professor.
 
 **Fluxo Alternativo**
-2a. Professor inexistente
-2a1. O sistema informa que o professor buscado não existe no sistema.
-2a2. Retorna ao passo 1 do fluxo principal.
+* 2a. Professor inexistente
+* 2a1. O sistema informa que o professor buscado não existe no sistema.
+* 2a2. Retorna ao passo 1 do fluxo principal.
 
 | Identificador   | UC004                    |
 |-----------------|--------------------------|
@@ -82,9 +82,9 @@
 2. O sistema exibe os dados do professor encontrado.
 
 **Fluxo Alternativo**
-2a. Professor inexistente
-2a1. O sistema informa que o professor buscado não existe no sistema.
-2a2. Retorna ao passo 1 do fluxo principal.
+* 2a. Professor inexistente
+* 2a1. O sistema informa que o professor buscado não existe no sistema.
+* 2a2. Retorna ao passo 1 do fluxo principal.
 
 | Identificador   | UC005                    |
 |-----------------|--------------------------|
@@ -104,9 +104,9 @@
 4. O sistema armazena as informações de renovação e atualiza o status da carteira.
 
 **Fluxo Alternativo**
-2a. Filiado inexistente
-2a1. O sistema informa que o filiado buscado não existe no sistema.
-2a2. Retorna ao passo 1 do fluxo principal.
+* 2a. Filiado inexistente
+* 2a1. O sistema informa que o filiado buscado não existe no sistema.
+* 2a2. Retorna ao passo 1 do fluxo principal.
 
 | Identificador   | UC006                    |
 |-----------------|--------------------------|
@@ -126,8 +126,8 @@
 4. O sistema armazena as informações do novo professor.
 
 **Fluxo de Extensão**
-4a. Carteira de filiado
-4a1. O sistema solicita a emissão de carteira de filiado para o novo professor.
+* 4a. Carteira de filiado
+* 4a1. O sistema solicita a emissão de carteira de filiado para o novo professor.
 
 | Identificador   | UC007                    |
 |-----------------|--------------------------|
@@ -164,8 +164,8 @@
 4. O sistema armazena as informações do novo aluno.
 
 **Fluxo de Extensão**
-4a. Carteira de filiado
-4a1. O sistema solicita a emissão de carteira de filiado para o novo aluno.
+* 4a. Carteira de filiado
+* 4a1. O sistema solicita a emissão de carteira de filiado para o novo aluno.
 
 | Identificador   | UC009                    |
 |-----------------|--------------------------|
@@ -185,9 +185,9 @@
 4. O sistema armazena as informações atualizadas da entidade.
 
 **Fluxo Alternativo**
-2a. Entidade inexistente
-2a1. O sistema informa que a entidade buscada não existe no sistema.
-2a2. Retorna ao passo 1 do fluxo principal.
+* 2a. Entidade inexistente
+* 2a1. O sistema informa que a entidade buscada não existe no sistema.
+* 2a2. Retorna ao passo 1 do fluxo principal.
 
 | Identificador   | UC010                    |
 |-----------------|--------------------------|
@@ -205,9 +205,9 @@
 2. O sistema exibe os dados da entidade encontrada.
 
 **Fluxo Alternativo**
-2a. Entidade inexistente
-2a1. O sistema informa que a entidade buscada não existe no sistema.
-2a2. Retorna ao passo 1 do fluxo principal.
+* 2a. Entidade inexistente
+* 2a1. O sistema informa que a entidade buscada não existe no sistema.
+* 2a2. Retorna ao passo 1 do fluxo principal.
 
 | Identificador   | UC011                    |
 |-----------------|--------------------------|
