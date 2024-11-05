@@ -11,6 +11,19 @@
 | Ponto de Inclusão | UC002 - Buscar Aluno    |
 | Ponto de Extensão | Não há                  |
 
+### UC001 - Atualizar Aluno
+**Fluxo Principal**
+1. A secretaria busca pelo aluno a ser atualizado.
+2. O sistema exibe o formulário de atualização de dados do aluno.
+3. A secretaria preenche o formulário com as informações necessárias.
+4. O sistema armazena as informações atualizadas do aluno.
+
+**Fluxo Alternativo**
+2a. Aluno inexistente
+- 2a1. O sistema informa que o aluno buscado não existe no sistema.
+- 2a2. Retorna ao passo 1 do fluxo principal.
+
+
 | Identificador   | UC002                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -20,6 +33,16 @@
 | Pós-Condições   | O sistema deve exibir as informações do aluno encontrado |
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
+
+### UC002 - Buscar Aluno
+**Fluxo Principal**
+1. A secretaria insere o critério de busca do aluno.
+2. O sistema exibe os dados do aluno encontrado.
+
+**Fluxo Alternativo**
+2a. Aluno inexistente
+- 2a1. O sistema informa que o aluno buscado não existe no sistema.
+- 2a2. Retorna ao passo 1 do fluxo principal.
 
 | Identificador   | UC003                    |
 |-----------------|--------------------------|
@@ -31,6 +54,18 @@
 | Ponto de Inclusão | UC004 - Buscar Professor |
 | Ponto de Extensão | Não há                  |
 
+### UC003 - Atualizar Professor
+**Fluxo Principal**
+1. A secretaria busca pelo professor a ser atualizado.
+2. O sistema exibe o formulário de atualização de dados do professor.
+3. A secretaria preenche o formulário com as informações necessárias.
+4. O sistema armazena as informações atualizadas do professor.
+
+**Fluxo Alternativo**
+2a. Professor inexistente
+- 2a1. O sistema informa que o professor buscado não existe no sistema.
+- 2a2. Retorna ao passo 1 do fluxo principal.
+
 | Identificador   | UC004                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -40,6 +75,16 @@
 | Pós-Condições   | O sistema deve exibir as informações do professor encontrado |
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
+
+### UC004 - Buscar Professor
+**Fluxo Principal**
+1. A secretaria insere o critério de busca do professor.
+2. O sistema exibe os dados do professor encontrado.
+
+**Fluxo Alternativo**
+2a. Professor inexistente
+- 2a1. O sistema informa que o professor buscado não existe no sistema.
+- 2a2. Retorna ao passo 1 do fluxo principal.
 
 | Identificador   | UC005                    |
 |-----------------|--------------------------|
@@ -51,6 +96,18 @@
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
 
+### UC005 - Renovar Carteira de Filiado
+**Fluxo Principal**
+1. A secretaria seleciona a opção de renovação de carteira.
+2. O sistema exibe o formulário de renovação.
+3. A secretaria preenche o formulário com as informações necessárias.
+4. O sistema armazena as informações de renovação e atualiza o status da carteira.
+
+**Fluxo Alternativo**
+2a. Filiado inexistente
+- 2a1. O sistema informa que o filiado buscado não existe no sistema.
+- 2a2. Retorna ao passo 1 do fluxo principal.
+
 | Identificador   | UC006                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -60,6 +117,17 @@
 | Pós-Condições   | O sistema deve armazenar as informações do novo professor |
 | Ponto de Inclusão | UC007 - Emitir Carteira de Filiado |
 | Ponto de Extensão | Não há                  |
+
+### UC006 - Adicionar Professor
+**Fluxo Principal**
+1. A secretaria seleciona a opção de adicionar professor.
+2. O sistema exibe o formulário de cadastro do professor.
+3. A secretaria preenche o formulário com as informações do professor.
+4. O sistema armazena as informações do novo professor.
+
+**Fluxo de Extensão**
+4a. Carteira de filiado
+- 4a1. O sistema solicita a emissão de carteira de filiado para o novo professor.
 
 | Identificador   | UC007                    |
 |-----------------|--------------------------|
@@ -71,6 +139,13 @@
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
 
+### UC007 - Emitir Carteira de Filiado
+**Fluxo Principal**
+1. A secretaria seleciona a opção de emitir carteira de filiado.
+2. O sistema exibe o formulário de emissão de carteira.
+3. A secretaria preenche o formulário com as informações do filiado.
+4. O sistema armazena as informações da nova carteira emitida.
+
 | Identificador   | UC008                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -80,6 +155,17 @@
 | Pós-Condições   | O sistema deve armazenar as informações do novo aluno |
 | Ponto de Inclusão | UC007 - Emitir Carteira de Filiado |
 | Ponto de Extensão | Não há                  |
+
+### UC008 - Adicionar Aluno
+**Fluxo Principal**
+1. A secretaria seleciona a opção de adicionar aluno.
+2. O sistema exibe o formulário de cadastro do aluno.
+3. A secretaria preenche o formulário com as informações do aluno.
+4. O sistema armazena as informações do novo aluno.
+
+**Fluxo de Extensão**
+4a. Carteira de filiado
+- 4a1. O sistema solicita a emissão de carteira de filiado para o novo aluno.
 
 | Identificador   | UC009                    |
 |-----------------|--------------------------|
@@ -91,6 +177,18 @@
 | Ponto de Inclusão | UC010 - Buscar Entidades/Academias |
 | Ponto de Extensão | Não há                  |
 
+### UC009 - Atualizar Entidades Acadêmicas
+**Fluxo Principal**
+1. A secretaria busca a entidade acadêmica a ser atualizada.
+2. O sistema exibe o formulário de atualização de dados da entidade.
+3. A secretaria preenche o formulário com as novas informações.
+4. O sistema armazena as informações atualizadas da entidade.
+
+**Fluxo Alternativo**
+2a. Entidade inexistente
+- 2a1. O sistema informa que a entidade buscada não existe no sistema.
+- 2a2. Retorna ao passo 1 do fluxo principal.
+
 | Identificador   | UC010                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -101,6 +199,16 @@
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
 
+### UC010 - Buscar Entidades/Academias
+**Fluxo Principal**
+1. A secretaria insere o critério de busca da entidade.
+2. O sistema exibe os dados da entidade encontrada.
+
+**Fluxo Alternativo**
+2a. Entidade inexistente
+- 2a1. O sistema informa que a entidade buscada não existe no sistema.
+- 2a2. Retorna ao passo 1 do fluxo principal.
+
 | Identificador   | UC011                    |
 |-----------------|--------------------------|
 | Atores          | Principal: Secretaria    |
@@ -110,3 +218,10 @@
 | Pós-Condições   | O sistema deve armazenar as informações da nova entidade |
 | Ponto de Inclusão | Não há                  |
 | Ponto de Extensão | Não há                  |
+
+### UC011 - Adicionar Entidades Acadêmicas
+**Fluxo Principal**
+1. A secretaria seleciona a opção de adicionar entidade acadêmica.
+2. O sistema exibe o formulário de cadastro da entidade.
+3. A secretaria preenche o formulário com as informações da entidade.
+4. O sistema armazena as informações da nova entidade acadêmica.
